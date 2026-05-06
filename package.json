@@ -1,0 +1,20 @@
+{
+  "name": "ai-agent-cli",
+  "version": "1.0.0",
+  "description": "A conversational CLI agent (Cursor/Windsurf-style) that clones websites by reasoning step-by-step and writing files.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "scaler": "node index.js"
+  },
+  "keywords": ["ai", "agent", "cli", "groq", "llm", "scaler", "cursor", "windsurf"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.7",
+    "chalk": "^5.3.0",
+    "dotenv": "^16.4.5",
+    "openai": "^4.67.3"
+  }
+}
